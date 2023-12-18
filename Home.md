@@ -3,7 +3,7 @@
 ### Project Prep
 
 * [Prep 1: Team Agreement](https://github.com/TheEastCode/Server_301/wiki/Team-Agreement)
-*  We need a pitch.
+* [Prep 2: The Pitch](https://github.com/TheEastCode/Server_301/wiki/The-Pitch)
 * [Prep 3: Repo and Tooling](https://github.com/TheEastCode/Server_301/wiki/Repo-and-Tooling)
 
 
