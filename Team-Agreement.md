@@ -50,3 +50,33 @@
   - Adjust weekend hours.
 - **After-Hours and Weekends:**
   - Via Slack and Asana
+
+Certainly! Here's a template to structure your team's Git workflow for your project:
+
+### Components on GitHub:
+
+1. **Codebase**: All project code, including frontend, backend, and any other related code, will reside in the repository.
+2. **Documentation**: Include project documentation, setup guides, and any essential information related to the project.
+
+### Sharing the Repository:
+
+- **Inviting Teammates**: Share repository access by inviting team members as collaborators with appropriate permissions (read, write, admin) based on their roles.
+- **Branch Permissions**: Set branch protection rules to ensure critical branches like `main` or `production` require code review before merging.
+
+### Git Flow:
+
+- **Branching Model**: Use a branching model like Git Flow (or a simplified version) where `develop` serves as the main integration branch and feature branches are created from `develop`.
+- **Feature Development**: Team members work on feature branches branched off `develop`, ensuring isolated development for each feature or task.
+
+### PR Review Workflow:
+
+- **PR Reviewers**: Two or more team members should review a PR to ensure code quality and accuracy. However, we're going to require one reviewer.
+- **Merging Authority**: We will not have a specified person responsible for merging PRs after successful reviews. We just require a successful review.
+- **Merging Frequency**: PRs are merged frequently as each feature or task is completed, ensuring continuous integration.
+- **Communication for Merge**: We will use SLACK to notify the team about PR readiness for merging. In the future, we'd like to consider automated notifications or tags for efficiency.
+
+### Communication for Merging:
+
+- **Merge Indication**: We will use a dedicated communication channel - Slack. 
+- **Team Alignment**: We will have daily team meetings to discuss completed features and pending PRs that are ready to merge.
+
