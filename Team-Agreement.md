@@ -51,7 +51,7 @@
 - **After-Hours and Weekends:**
   - Via Slack and Asana
 
-Certainly! Here's a template to structure your team's Git workflow for your project:
+## Git Process -
 
 ### Components on GitHub:
 
