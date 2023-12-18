@@ -15,8 +15,8 @@
 #### Branch Scaffold
 
 * Main
-* Testing Branch - Beta-Social
-* Team Branches (PR to Beta-Social Branch)
+* Testing Branch - Beta-Goal
+* Team Branches (PR to Beta-Goal Branch)
   -SGJ
   -FAT
   -EY
