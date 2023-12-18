@@ -8,6 +8,8 @@
 
 
 ### Helpful Docs
-[Implementation Strategy](https://github.com/TheEastCode/Server_301/wiki/Implementation-Strategies)
+
+* [Implementation Strategy](https://github.com/TheEastCode/Server_301/wiki/Implementation-Strategies)
+* [User Stories](https://github.com/TheEastCode/Client_301/wiki/User-Stories)
 
 ### Team Reports
