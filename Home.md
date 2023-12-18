@@ -7,4 +7,7 @@
 * [Prep 3: Repo and Tooling](https://github.com/TheEastCode/Server_301/wiki/Repo-and-Tooling)
 
 
+### Helpful Docs
+[Implementation Strategy](https://github.com/TheEastCode/Server_301/wiki/Implementation-Strategies)
+
 ### Team Reports
